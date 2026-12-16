@@ -37,14 +37,14 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "news-i-passed-my-phd-dissertation-defence-with-the-result-accepted-as-submitted",
-          title: 'I passed my PhD dissertation defence with the result ‘accepted as submitted’.',
-          description: "",
-          section: "News",},{id: "news-a-first-author-study-on-phonetic-recalibration-has-been-presented-at-labphon20-in-montreal",
+        },{id: "news-a-first-author-study-on-phonetic-recalibration-has-been-presented-at-labphon20-in-montreal",
           title: 'A first-author study on phonetic recalibration has been presented at LabPhon20 in Montreal!...',
           description: "",
           section: "News",},{id: "news-a-first-author-paper-on-associations-between-music-perception-and-production-of-l2-english-lexical-stress-has-been-published-in-applied-psycholinguistics",
           title: 'A first-author paper on associations between music perception and production of L2 English...',
+          description: "",
+          section: "News",},{id: "news-a-first-author-paper-on-music-perception-and-l2-vowel-production-has-been-accepted-for-poster-presentation-at-icphs2027",
+          title: 'A first-author paper on music perception and L2 vowel production has been accepted...',
           description: "",
           section: "News",},{id: "projects-accent-adaptation-in-perception",
           title: 'accent adaptation in perception',
